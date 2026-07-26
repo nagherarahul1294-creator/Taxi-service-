@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#16191c"/><stop offset="1" stop-color="#30343a"/></linearGradient></defs>
+<rect width="1600" height="800" fill="url(#g)"/>
+<path d="M0 620 L1600 400 L1600 800 L0 800Z" fill="#0a0c0e"/>
+<path d="M0 690 L1600 470" stroke="#ffc400" stroke-width="7" stroke-dasharray="70 50" opacity=".7"/>
+<g transform="translate(830 250)">
+<path d="M60 250 L145 125 Q180 85 240 75 L560 75 Q620 78 675 125 L760 250 Q785 270 790 320 L790 380 Q790 410 755 410 L55 410 Q20 410 20 380 L20 320 Q20 275 60 250Z" fill="#eab600" stroke="#111" stroke-width="14"/>
+<path d="M165 125 L250 90 L535 90 L625 125 L670 205 L115 205Z" fill="#242a30" stroke="#111" stroke-width="9"/>
+<path d="M250 96 L250 202 M535 96 L535 202" stroke="#111" stroke-width="9"/>
+<circle cx="155" cy="405" r="70" fill="#101214" stroke="#777" stroke-width="18"/><circle cx="155" cy="405" r="30" fill="#555"/>
+<circle cx="650" cy="405" r="70" fill="#101214" stroke="#777" stroke-width="18"/><circle cx="650" cy="405" r="30" fill="#555"/>
+<rect x="335" y="25" width="145" height="55" rx="10" fill="#ffc400" stroke="#111" stroke-width="8"/><text x="407" y="65" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold">TAXI</text>
+<text x="400" y="300" text-anchor="middle" font-family="Arial" font-size="48" font-weight="bold" fill="#111">PRABHASHTIRTH</text>
+</g></svg>
